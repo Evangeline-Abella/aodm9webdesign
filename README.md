@@ -4,6 +4,8 @@
 Shopee-Admin Portfolio Hub is a dynamic, full-stack web application that combines a high-fidelity user interface recreation of the Shopee platform with an interactive personal portfolio and an Office Administration academic hub. Developed using Visual Studio Code, HTML, CSS, and PHP, the system provides actual database-driven validation connected to a MySQL backend (phpMyAdmin) for secure user authentication. Beyond the login system, it features comprehensive personal portfolios and professional career track promotional pages for the group members.
 
 ## Live Demo
+https://aodm9webdesign.infinityfreeapp.com
+
 http://my-shopee-clone.infinityfreeapp.com
 
 ## GitHub Repository
